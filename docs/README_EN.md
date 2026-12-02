@@ -181,20 +181,6 @@ Video links and supporting materials are available in [Hello-Agents Video Course
   <p>⭐ If this project helps you, please give us a Star!</p>
 </div>
 
-## Reader Community Group
-
-<div align='center'>
-	<img src="https://raw.githubusercontent.com/datawhalechina/Hello-Agents/main/读者群二维码.png" alt="阅读群额码" width="30%">
-	<p>Scan the QR code to join the reader community group and discuss with more learners</p>
-</div>
-
-## About Datawhale
-
-<div align='center'>
-    <img src="./images/datawhale.png" alt="Datawhale" width="30%">
-    <p>Scan the QR code to follow the Datawhale official account and get more quality open-source content</p>
-</div>
-
 ## 🎓 Citation
 
 If Hello-Agents is helpful to your research or work, please cite:

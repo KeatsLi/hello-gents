@@ -132,11 +132,6 @@
 - HelloAgents框架已经更新V1.0.0版本，将会继续完善，增加更多好用，轻量化的工具和特性，兼容学习版本。
 - 2026年5月更新智能体最新学习路线, [点击](https://github.com/datawhalechina/Agent-Learning-Hub) 查询
 - 感谢大家助力7W Star! 现在提供调查问卷，供大家填写自己需要学习的智能体内容。后续作品《从零开始训练智能体》，帮助每一个学习者掌握从零到一训练自定义场景智能体模型的能力。
-<div align='center'>
-    <img src="./读者反馈问卷.png" alt="读者反馈问卷" width="30%">
-    <p>扫描二维码填写反馈意见，助力新项目共同成长</p>
-</div>
-
 ## 🤝 如何贡献
 
 我们是一个开放的开源社区，欢迎任何形式的贡献！
@@ -198,20 +193,6 @@
 
 <div align="center">
   <p>⭐ 如果这个项目对你有帮助，请给我们一个 Star！</p>
-</div>
-
-## 读者交流群
-
-<div align='center'>
-    <img src="./读者群二维码.png" alt="读者群二维码" width="30%">
-    <p>扫描二维码加入读者交流群，与更多学习者交流讨论</p>
-</div>
-
-## 关于 Datawhale
-
-<div align='center'>
-    <img src="./docs/images/datawhale.png" alt="Datawhale" width="30%">
-    <p>扫描二维码关注 Datawhale 公众号，获取更多优质开源内容</p>
 </div>
 
 ## 🎓 引用

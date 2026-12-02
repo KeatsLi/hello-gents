@@ -186,20 +186,6 @@
   <p>⭐ 如果这个项目对你有帮助，请给我们一个 Star！</p>
 </div>
 
-## 读者交流群
-
-<div align='center'>
-    <img src="../读者群二维码.png" alt="读者群二维码" width="30%">
-    <p>扫描二维码加入读者交流群，与更多学习者交流讨论</p>
-</div>
-
-## 关于 Datawhale
-
-<div align='center'>
-    <img src="./images/datawhale.png" alt="Datawhale" width="30%">
-    <p>扫描二维码关注 Datawhale 公众号，获取更多优质开源内容</p>
-</div>
-
 ## 🎓 引用
 
 如果 Hello-Agents 对您的研究或工作有所帮助，欢迎引用：
